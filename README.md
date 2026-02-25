@@ -445,15 +445,3 @@ L'interface affiche :
 ```
 
 ---
-
-## 📞 Contact
-
-**Adam Fennassi**  
-Projet réalisé dans le cadre du cours de Programmation Orientée Objet  
-Décembre 2024
-
----
-
-## 📜 Licence
-
-Ce projet est réalisé à des fins éducatives.
